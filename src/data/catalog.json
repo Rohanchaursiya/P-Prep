@@ -1,0 +1,290 @@
+{
+  "courses": [
+    {
+      "id": "backend",
+      "name": "Backend",
+      "technologies": [
+        {
+          "id": "kafka",
+          "name": "Apache Kafka",
+          "topics": [
+            "Fundamentals",
+            "Topics, Partitions and Storage",
+            "Producers",
+            "Consumers and Groups",
+            "Replication and Reliability",
+            "Delivery Guarantees",
+            "Error Handling",
+            "Schemas, Connect and Streams",
+            "Operations, Performance and Security",
+            "Kafka with Spring Boot",
+            "Scenario Questions"
+          ],
+          "questionCount": 68
+        },
+        {
+          "id": "aws",
+          "name": "AWS",
+          "topics": [
+            "Cloud Fundamentals",
+            "IAM and Accounts",
+            "Networking",
+            "EC2 and Scaling",
+            "Lambda and Serverless",
+            "Containers",
+            "Storage",
+            "Databases",
+            "Messaging and Integration",
+            "Security",
+            "Monitoring and Deployment",
+            "Reliability and Cost",
+            "Scenario and Design Questions"
+          ],
+          "questionCount": 106
+        },
+        {
+          "id": "computernetworks",
+          "name": "Computer Networks",
+          "topics": [
+            "Fundamentals",
+            "OSI and TCP/IP Models",
+            "Data Link Layer",
+            "IP Addressing and Subnetting",
+            "Routing and Network Layer",
+            "TCP",
+            "UDP and QUIC",
+            "DNS",
+            "HTTP and HTTPS",
+            "Real-time and Other Protocols",
+            "Proxies, Load Balancers and CDNs",
+            "Network Security",
+            "Numerical and Scenario Questions"
+          ],
+          "questionCount": 106
+        },
+        {
+          "id": "docker",
+          "name": "Docker",
+          "topics": [
+            "Fundamentals",
+            "Images",
+            "Containers",
+            "Dockerfile",
+            "Storage",
+            "Networking",
+            "Docker Compose",
+            "Internals",
+            "Security",
+            "Registries and CI/CD",
+            "Production and Performance",
+            "Orchestration",
+            "Troubleshooting and Scenarios"
+          ],
+          "questionCount": 122
+        },
+        {
+          "id": "github",
+          "name": "Git and GitHub",
+          "topics": [
+            "Fundamentals",
+            "Everyday Commands",
+            "Branching and Merging",
+            "Rebase and Rewriting History",
+            "Undoing and Recovering",
+            "Remotes and Syncing",
+            "Git Internals",
+            "Advanced Git",
+            "GitHub Collaboration",
+            "Branching Strategies and Releases",
+            "GitHub Actions and CI/CD",
+            "Security",
+            "Scenario Questions"
+          ],
+          "questionCount": 130
+        },
+        {
+          "id": "gcp",
+          "name": "Google Cloud (GCP)",
+          "topics": [
+            "Fundamentals",
+            "IAM and Identity",
+            "Networking",
+            "Compute Engine",
+            "Cloud Run and Serverless",
+            "Google Kubernetes Engine",
+            "Cloud Storage",
+            "Databases",
+            "BigQuery and Data",
+            "Messaging and Integration",
+            "Security, Monitoring and Deployment",
+            "Reliability and Cost",
+            "Scenario and Design Questions"
+          ],
+          "questionCount": 99
+        },
+        {
+          "id": "grafana",
+          "name": "Grafana and Observability",
+          "topics": [
+            "Observability Fundamentals",
+            "Grafana Basics",
+            "Dashboards",
+            "Prometheus",
+            "Metric Types and Labels",
+            "PromQL",
+            "Logs with Loki",
+            "Tracing and OpenTelemetry",
+            "Alerting and SLOs",
+            "Administration and Security",
+            "Scenario Questions"
+          ],
+          "questionCount": 69
+        },
+        {
+          "id": "graphql",
+          "name": "GraphQL",
+          "topics": [
+            "Fundamentals",
+            "Schema and Types",
+            "Queries",
+            "Mutations and Subscriptions",
+            "Resolvers and Execution",
+            "Performance and N+1",
+            "Error Handling",
+            "Pagination and Caching",
+            "Security",
+            "Schema Design and Evolution",
+            "Federation and Architecture",
+            "Testing and Operations",
+            "Scenario Questions"
+          ],
+          "questionCount": 95
+        },
+        {
+          "id": "linux",
+          "name": "Linux",
+          "topics": [
+            "Fundamentals",
+            "Files and Directories",
+            "Permissions and Users",
+            "Text Processing",
+            "Processes and Signals",
+            "Memory and CPU",
+            "Disks and Filesystems",
+            "Networking",
+            "Services, Boot and Packages",
+            "Shell and Scripting",
+            "SSH and Security",
+            "Logs, Scheduling and Tools",
+            "Troubleshooting Scenarios"
+          ],
+          "questionCount": 122
+        },
+        {
+          "id": "mongodb",
+          "name": "MongoDB",
+          "topics": [
+            "Fundamentals",
+            "CRUD and Query Operators",
+            "Data Modeling",
+            "Indexing",
+            "Aggregation Framework",
+            "Transactions, Consistency and Concurrency",
+            "Replication",
+            "Sharding",
+            "Storage Engine and Performance",
+            "Security",
+            "Backup, Operations and Special Features",
+            "Application Integration",
+            "Scenario and System Design Questions"
+          ],
+          "questionCount": 154
+        },
+        {
+          "id": "operatingsystem",
+          "name": "Operating System",
+          "topics": [
+            "Fundamentals",
+            "Processes",
+            "Threads and Concurrency",
+            "CPU Scheduling",
+            "Synchronization",
+            "Deadlocks",
+            "Memory Management",
+            "Virtual Memory",
+            "File Systems",
+            "I/O and Disk",
+            "Virtualization and Security",
+            "Backend-focused Questions",
+            "Numerical and Scenario Questions"
+          ],
+          "questionCount": 116
+        },
+        {
+          "id": "redis",
+          "name": "Redis",
+          "topics": [
+            "Fundamentals",
+            "Data Types",
+            "Keys, Expiry and Eviction",
+            "Caching",
+            "Atomicity, Transactions and Lua",
+            "Locks and Rate Limiting",
+            "Messaging",
+            "Persistence",
+            "Replication, Sentinel and Cluster",
+            "Performance, Operations and Security",
+            "Scenario Questions"
+          ],
+          "questionCount": 63
+        },
+        {
+          "id": "rest",
+          "name": "REST API",
+          "topics": [
+            "Fundamentals",
+            "HTTP Methods",
+            "Status Codes and Headers",
+            "Resource and URL Design",
+            "Pagination, Filtering and Payloads",
+            "Versioning and Documentation",
+            "Authentication and Authorization",
+            "Security",
+            "Caching and Performance",
+            "Reliability",
+            "Testing and Operations",
+            "REST vs Other Styles",
+            "Scenario and Design Questions"
+          ],
+          "questionCount": 107
+        },
+        {
+          "id": "sql",
+          "name": "SQL",
+          "topics": [
+            "Fundamentals",
+            "Keys and Constraints",
+            "Querying Basics",
+            "Joins",
+            "Subqueries and CTEs",
+            "Aggregation and Window Functions",
+            "Normalization and Schema Design",
+            "Indexing",
+            "Query Optimization",
+            "Transactions and Concurrency",
+            "Views, Procedures and Triggers",
+            "Scaling and Operations",
+            "Security",
+            "Scenario and System Design Questions"
+          ],
+          "questionCount": 143
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "name": "Frontend",
+      "technologies": []
+    }
+  ]
+}

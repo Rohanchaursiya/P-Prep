@@ -1,0 +1,159 @@
+.item {
+  --number: 3rem;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: var(--sticky);
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+}
+
+.row:hover {
+  background: var(--surface);
+}
+
+.heading {
+  flex: 1;
+  min-width: 0;
+  font-size: 1.15rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.toggle {
+  display: grid;
+  grid-template-columns: var(--number) minmax(0, 1fr);
+  align-items: baseline;
+  width: 100%;
+  padding: 1rem 0.5rem;
+  border: 0;
+  background: none;
+  font-weight: inherit;
+  text-align: left;
+}
+
+.number {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+/* Opening a question draws the highlighter across it. */
+.text > * {
+  padding: 0.1em 0.25em;
+  margin-left: -0.25em;
+  background: linear-gradient(var(--mark), var(--mark)) no-repeat left / 0 100%;
+  box-decoration-break: clone;
+  transition: background-size 0.3s ease-out;
+}
+
+.item[data-known='true'] .text > * {
+  color: var(--muted);
+}
+
+.item[data-open='true'] .text > * {
+  background-size: 100% 100%;
+  color: var(--on-mark);
+}
+
+.item[data-open='true'] .text code {
+  background: none;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin-top: 0.2rem;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.level {
+  font-weight: 650;
+}
+
+.level[data-level='Basic'] {
+  color: var(--basic);
+}
+
+.level[data-level='Intermediate'] {
+  color: var(--intermediate);
+}
+
+.level[data-level='Advanced'] {
+  color: var(--advanced);
+}
+
+.known {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin-top: 0.4rem;
+  border: 0;
+  background: none;
+}
+
+.known svg {
+  width: 1.8rem;
+  padding: 0.15rem;
+  border: 2px solid var(--muted);
+  border-radius: 50%;
+  fill: none;
+  stroke: transparent;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.known:hover svg {
+  border-color: var(--primary);
+  stroke: var(--primary);
+}
+
+.known[aria-pressed='true'] svg {
+  border-color: var(--primary);
+  background: var(--primary);
+  stroke: var(--bg);
+}
+
+.answer {
+  max-width: 50rem;
+  padding: 0.25rem 0.5rem 2rem calc(var(--number) + 0.5rem);
+}
+
+.example {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--border);
+}
+
+.exampleLabel {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+@media (max-width: 600px) {
+  .item {
+    --number: 2.7rem;
+  }
+
+  .toggle {
+    padding-left: 0;
+  }
+
+  .answer {
+    padding-inline: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .text > * {
+    transition: none;
+  }
+}

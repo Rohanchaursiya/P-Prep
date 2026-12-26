@@ -1,0 +1,88 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-radius: 10px;
+  background: var(--band);
+  color: var(--on-band);
+}
+
+.card :focus-visible {
+  outline-color: var(--mark);
+}
+
+.card[data-empty='true'] {
+  border: 2px solid var(--border);
+  background: none;
+  color: var(--text);
+}
+
+.card[data-empty='true'] :focus-visible {
+  outline-color: var(--primary);
+}
+
+.title {
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+}
+
+.card[data-empty='true'] .title {
+  font-size: clamp(2rem, 3vw, 2.75rem);
+}
+
+.count {
+  font-size: 1.1rem;
+  opacity: 0.85;
+}
+
+.technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.technology {
+  position: relative;
+  z-index: 1;
+  display: block;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--on-band-muted);
+  border-radius: 6px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.technology:hover {
+  border-color: var(--mark);
+  background: var(--mark);
+  color: var(--on-mark);
+}
+
+.browse {
+  margin-top: auto;
+  padding: 0.4rem 0;
+  color: inherit;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-underline-offset: 0.25em;
+}
+
+.browse::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.browse span {
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+.card:hover .browse span {
+  transform: translateX(0.3rem);
+}

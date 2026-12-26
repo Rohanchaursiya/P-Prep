@@ -1,0 +1,64 @@
+.bar {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  display: flex;
+  gap: 0.75rem;
+  padding: 1.25rem 0 0.9rem;
+  background: var(--bg);
+}
+
+.search {
+  flex: 1 1 10rem;
+  min-width: 0;
+  height: 2.9rem;
+  padding: 0 0.9rem;
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+.search::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.levels {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.level {
+  height: 2.9rem;
+  padding: 0 0.7rem;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  font-size: 0.95rem;
+}
+
+.level:hover {
+  background: var(--surface);
+}
+
+.level[aria-pressed='true'] {
+  background: var(--primary);
+  color: var(--bg);
+  font-weight: 650;
+}
+
+/* On small screens the topic menu stays on top instead. */
+@media (max-width: 900px) {
+  .bar {
+    position: static;
+    flex-wrap: wrap;
+  }
+
+  .search {
+    flex-basis: 100%;
+  }
+
+  .levels {
+    flex-wrap: wrap;
+  }
+}
