@@ -1,0 +1,16 @@
+.section {
+  margin-top: 3rem;
+  scroll-margin-top: var(--sticky);
+}
+
+.title {
+  padding-bottom: 0.75rem;
+  border-bottom: 4px solid var(--primary);
+  font-size: clamp(1.6rem, 3.5vw, 2.1rem);
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

@@ -1,0 +1,44 @@
+.band {
+  background: var(--band);
+  color: var(--on-band);
+}
+
+.band :focus-visible {
+  outline-color: var(--mark);
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem 3rem;
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: 0.75rem var(--gutter) 2rem;
+}
+
+.text {
+  display: grid;
+  justify-items: start;
+  gap: 0.35rem;
+}
+
+.title {
+  font-size: clamp(2.25rem, 7vw, 4.25rem);
+  overflow-wrap: anywhere;
+}
+
+.description {
+  max-width: 58ch;
+  color: var(--on-band-muted);
+}
+
+.back {
+  padding: 0.5rem 0;
+  color: var(--on-band-muted);
+}
+
+.aside {
+  flex: 0 1 20rem;
+}

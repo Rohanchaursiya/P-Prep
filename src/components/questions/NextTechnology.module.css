@@ -1,0 +1,33 @@
+.next {
+  display: block;
+  background: var(--mark);
+  color: var(--on-mark);
+  text-decoration: none;
+}
+
+.next:focus-visible {
+  outline-color: var(--on-mark);
+  outline-offset: -6px;
+}
+
+.inner {
+  display: grid;
+  gap: 0.25rem;
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: 2rem var(--gutter) 2.25rem;
+}
+
+.name {
+  font-family: var(--display);
+  font-stretch: 112%;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 760;
+  line-height: 1.1;
+}
+
+.next:hover .name {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.15em;
+}

@@ -1,0 +1,94 @@
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/atkinson-hyperlegible-next';
+@import '@fontsource-variable/atkinson-hyperlegible-mono';
+
+/* Aubergine for structure, citron as the highlighter pen. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #1a121c);
+  --surface: light-dark(#f6f2f7, #261b29);
+  --text: light-dark(#251629, #f1eaf2);
+  --muted: light-dark(#665569, #b9a9bc);
+  --border: light-dark(#ddd3df, #44344a);
+  --primary: light-dark(#5b1f62, #e3b4e8);
+  --band: #3b1341;
+  --on-band: #ffffff;
+  --on-band-muted: #dcc8df;
+  --mark: #dcea55;
+  --on-mark: #251629;
+  --hero: light-dark(#dcea55, #3b1341);
+  --on-hero: light-dark(#251629, #ffffff);
+  --slab: light-dark(#3b1341, #dcea55);
+  --on-slab: light-dark(#ffffff, #251629);
+  --basic: light-dark(#17693f, #86d8a8);
+  --intermediate: light-dark(#8a4b00, #f0bd72);
+  --advanced: light-dark(#ae2348, #ff9fb4);
+  --page: 1240px;
+  --gutter: clamp(1.1rem, 4vw, 2.5rem);
+  --display: 'Archivo Variable', system-ui, sans-serif;
+  --mono: 'Atkinson Hyperlegible Mono Variable', Consolas, monospace;
+  font-family: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+  font-size: 106.25%;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--display);
+  font-stretch: 112%;
+  font-weight: 720;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+a {
+  color: var(--primary);
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

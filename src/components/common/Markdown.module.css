@@ -1,0 +1,52 @@
+.markdown {
+  overflow-wrap: anywhere;
+}
+
+.markdown > * + * {
+  margin-top: 0.75rem;
+}
+
+.markdown :is(ul, ol) {
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+}
+
+.markdown code {
+  padding: 0.1em 0.3em;
+  border-radius: 4px;
+  background: var(--surface);
+  font-family: var(--mono);
+  font-size: 0.9em;
+}
+
+.markdown pre {
+  margin-bottom: 0;
+  padding: 0.75rem;
+  overflow-x: auto;
+  border-radius: 8px;
+  background: var(--surface);
+  font-size: 0.85rem;
+  overflow-wrap: normal;
+}
+
+.markdown pre code {
+  padding: 0;
+  background: none;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  overflow-wrap: normal;
+}
+
+.markdown table {
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.markdown :is(th, td) {
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}

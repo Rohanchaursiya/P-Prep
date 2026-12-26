@@ -1,0 +1,76 @@
+.hero {
+  background: var(--hero);
+  color: var(--on-hero);
+}
+
+.hero :focus-visible {
+  outline-color: var(--on-hero);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  align-items: center;
+  gap: 2.5rem clamp(2rem, 5vw, 4.5rem);
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 5rem) var(--gutter);
+}
+
+.pitch {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.title {
+  font-size: clamp(2.4rem, 6.8vw, 5.2rem);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+
+.slab {
+  padding: 0 0.12em 0.04em;
+  margin-left: -0.06em;
+  background: linear-gradient(var(--slab), var(--slab)) no-repeat left / 100% 100%;
+  color: var(--on-slab);
+  white-space: nowrap;
+}
+
+.lead {
+  max-width: 44ch;
+  font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+}
+
+.continue {
+  color: inherit;
+  font-weight: 700;
+  text-underline-offset: 0.25em;
+}
+
+.placeholder {
+  min-height: 25rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .slab {
+    animation: cover 0.7s 0.25s cubic-bezier(0.7, 0, 0.2, 1) backwards;
+  }
+}
+
+@keyframes cover {
+  from {
+    background-size: 0 100%;
+    color: var(--on-hero);
+  }
+}
+
+@media (max-width: 900px) {
+  .placeholder {
+    min-height: 18rem;
+  }
+
+  .inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
